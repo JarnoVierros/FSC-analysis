@@ -31,3 +31,9 @@ track_test: track_test.cpp
 
 rho_analysis: rho_analysis.cpp rho_selector.cpp
 	g++ rho_analysis.cpp rho_selector.cpp $$(root-config --glibs --cflags --libs) -L/home/jarno/libs -o rho_analysis.exe
+
+Calorimeter_analysis: Calorimeter_analysis.cpp
+	g++ Calorimeter_analysis.cpp $$(root-config --glibs --cflags --libs) -L/home/jarno/libs -o Calorimeter_analysis.exe
+
+
+

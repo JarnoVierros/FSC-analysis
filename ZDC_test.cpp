@@ -23,11 +23,11 @@ int main() {
     gStyle->SetOptStat(0);
 
     cout << "starting" << endl;
-    TFile* file(TFile::Open("data/ZDC_test.root"));
+    TFile* file(TFile::Open("data/FSC_data_0.root"));
 
-    //TTree* tree(file->Get<TTree>("FSCAnalyzerHC/fscdigi"));
-    //tree->Print();
-    //return 0;
+    TTree* tree(file->Get<TTree>("FSCAnalyzerHC/fscdigi"));
+    tree->Print();
+    return 0;
 
     TTreeReader reader("zdcanalyzer/zdcrechit", file);
     

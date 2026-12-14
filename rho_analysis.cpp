@@ -45,8 +45,8 @@ int main() {
     TTreeReader Tracker_reader("trackAnalyzer/trackTree", Tracker_file);
     TTreeReader HF_reader("rechitanalyzer/hf", HF_file);
 
-    TTreeReaderValue<Float_t> ZDC_sumMinus(ZDC_rechit_reader, "sumMinus");;
-    TTreeReaderValue<Float_t> ZDC_sumPlus(ZDC_rechit_reader, "sumPlus");;
+    TTreeReaderValue<Float_t> ZDC_sumMinus(ZDC_rechit_reader, "sumMinus");
+    TTreeReaderValue<Float_t> ZDC_sumPlus(ZDC_rechit_reader, "sumPlus");
 
     TTreeReaderValue<Int_t> nTrk(Tracker_reader, "nTrk");
 
